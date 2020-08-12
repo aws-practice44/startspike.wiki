@@ -1,5 +1,4 @@
-Welcome to the startspike wiki!
+# 目次
 
-# abc
-
-[[foo]]
+[[文書規約]]
+[[接続先情報]]
